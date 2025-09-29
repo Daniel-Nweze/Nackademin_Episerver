@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cms24__episerver", "cms24__episerver.csproj", "{DF00A637-635B-40CA-8C2A-7C4DECD2D265}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF00A637-635B-40CA-8C2A-7C4DECD2D265}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF00A637-635B-40CA-8C2A-7C4DECD2D265}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF00A637-635B-40CA-8C2A-7C4DECD2D265}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF00A637-635B-40CA-8C2A-7C4DECD2D265}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B8C39FC2-B7DE-4794-B29C-49A9C3226142}
+	EndGlobalSection
+EndGlobal
